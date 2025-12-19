@@ -1,0 +1,5 @@
+{
+  "name": "LendSmart AI Chatbot",
+  "description": "An intelligent loan assistant that evaluates eligibility based on salary and credit history, calculates EMI, and provides financial guidance using NLP.",
+  "requestFramePermissions": []
+}
